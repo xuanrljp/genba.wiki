@@ -1,4 +1,4 @@
-# Ruby&Rails
+# 開発環境  
 
 ## Bundle
 1. Gemfileを生成  
@@ -21,5 +21,27 @@ bundle install --path vendor/bundle
 5. インストール済みのgemパッケージを更新  
 `bundle update`
 
+# 言語レシピ
 
+## 空判断
+1. nil?  
+Ruby标准方法  
+`nil.nil? #true `  
+`"".nil? #false `  
+2. empty?  
+String，Array等的标准方法。  
+`"".empty? #true `   
+` [].empty? #true `   
+`" ".empty? #false `   
+3. blank?  
+rails方法  nil? or empty?   
+4. present?  
+rails方法  !blank?  
 
+ActiveRecord 使用例  
+`@users = User.all`
+`if @users.present?`
+  `...`
+`else`
+  `puts "no users"`
+`end`
