@@ -39,9 +39,9 @@ rails方法  nil? or empty?
 rails方法  !blank?  
 
 ActiveRecord 使用例  
-`@users = User.all`
-`if @users.present?`
-  `...`
-`else`
-  `puts "no users"`
-`end`
+`@users = User.all`  
+`if @users.present?`  
+  `...`  
+`else`  
+  `puts "no users"`  
+`end`  
