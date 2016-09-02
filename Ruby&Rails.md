@@ -48,13 +48,12 @@ ActiveRecord 使用例子
 
 # Class method  
 # 特異クラスによるクラスメソッドの定義例  
-class Foo  
-  class << self  
-    def a_class_method  
-    end  
-
-    def another_class_method  
-      # 二つ定義しても self つけなくていいから便利！ 
-    end  
-  end  
-end  
+`class Foo  `  
+  `class << self  `  
+    `def a_class_method  `  
+    `end  `  
+    `def another_class_method  `  
+      `# 二つ定義しても self つけなくていいから便利！ `  
+    `end  `  
+  `end  `  
+`end  `  
