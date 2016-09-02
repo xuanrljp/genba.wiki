@@ -38,10 +38,10 @@ rails方法  nil? or empty?
 4. present?  
 rails方法  !blank?  
 
-ActiveRecord 使用例  
-`@users = User.all`
-`if @users.present?`
-  `...`
-`else`
-  `puts "no users"`
-`end`
+ActiveRecord 使用例子
+`@users = User.all`  
+`if @users.present?`  
+  `...`  
+`else`  
+  `puts "no users"`  
+`end`  
