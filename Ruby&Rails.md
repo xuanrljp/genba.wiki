@@ -21,6 +21,10 @@ bundle install --path vendor/bundle
 5. インストール済みのgemパッケージを更新  
 `bundle update`
 
+##Migrate  
+rake db:migrate RAILS_ENV=development  
+
+
 # 言語レシピ
 
 ## 空判断
